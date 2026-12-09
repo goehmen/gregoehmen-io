@@ -21,6 +21,7 @@ const navItems: NavItem[] = [
   { label: 'Testimonials', href: '/#testimonials' },
   { label: 'Book a Call', href: '/#book' },
   { label: 'Blog', href: '/blog' },
+  { label: 'Oura', href: '/oura' },
   {
     label: 'Portfolio',
     href: 'https://goehmen.dev',
